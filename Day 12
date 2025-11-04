@@ -1,0 +1,45 @@
+1.Coding Standards:
+
+Coding standards are guidelines and best practices that developers follow to write clean, readable, maintainable, and efficient code.
+These standards ensure consistency across the codebase, making it easier for developers to understand, modify, and collaborate on the code.
+
+Formating ans style
+1.Identification: us space consistence use of space.
+2.Brace style: placement of curry braces in order .
+3.White length: limit the max no.of character.
+4.white space: consistent use of around operators.
+
+Naming conventions
+1.varaible: using descriptive names,oten following camel case.
+2.class: using pascal case.
+3.Functions:using descriptive names,often camel case.
+
+Documentation:
+comments: using clear & concise comments to explain complex logic.
+Docstring: providing & compress document from funtion, class, modules.
+File Header: Include information author, version and copy rights
+
+code Standard design:
+Modularity:Break down code into small pieces, reusability and ffuntion module
+Error Handling:Implement robustic error handling mechanism.
+
+
+2.Benefits of Static Testing:  
+
+1. Early Detection of Defects:  
+    Helps identify errors, inconsistencies, or missing requirements early in the development cycle, saving time and cost.  
+
+2. Cost-Effective:  
+    Fixing defects in early stages (requirements/design) is cheaper than in later stages during dynamic testing.  
+
+3. Improves Software Quality:  
+    Ensures code standards, design guidelines, and documentation are followed, leading to higher-quality software.  
+
+4. Prevents Critical Errors:  
+   Helps catch syntax errors, logic flaws, or security vulnerabilities before execution.  
+
+5. Better Documentation and Compliance:  
+    Enhances readability of code and documents, useful for audits and regulatory compliance.  
+
+6. Saves Testing Time:  
+    Reduces the number of defects that would appear during dynamic testing, making the testing process faster and more efficient.  
